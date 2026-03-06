@@ -1,0 +1,289 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "gallery": "Gallery"
+  },
+  "common": {
+    "startProject": "Start your project",
+    "exploreProjects": "Explore projects",
+    "seeAllProjects": "See all projects",
+    "viewProject": "View project",
+    "bookConsultation": "Book a consultation",
+    "backHome": "Back to home",
+    "backToProjects": "Back to projects",
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "seo": {
+    "home": {
+      "title": "VerdeScape | Design, Build & Renovation Landscape Studio",
+      "description": "Luxury landscape design, build, and renovation studio creating elegant outdoor spaces for residential and commercial projects."
+    },
+    "projects": {
+      "title": "Projects | VerdeScape",
+      "description": "Browse curated landscape projects across villas, courtyards, commercial parks, and poolside environments."
+    },
+    "about": {
+      "title": "About | VerdeScape",
+      "description": "Meet VerdeScape, a landscape design and build studio focused on elegant outdoor experiences and premium execution."
+    },
+    "contact": {
+      "title": "Contact | VerdeScape",
+      "description": "Get in touch with VerdeScape to plan your next landscape design, build, or renovation project."
+    },
+    "terms": {
+      "title": "Terms & Conditions | VerdeScape",
+      "description": "Read the terms and conditions for using the VerdeScape website and services."
+    },
+    "privacy": {
+      "title": "Privacy Policy | VerdeScape",
+      "description": "Read the VerdeScape privacy policy and how we use contact information submitted through our website."
+    },
+    "gallery": {
+      "title": "Gallery | VerdeScape",
+      "description": "Explore the VerdeScape gallery of luxury gardens, poolscapes, courtyards, and outdoor living environments."
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Landscape design, build & renovation",
+      "title": "Outdoor spaces designed to feel elevated, calm, and unforgettable.",
+      "description": "We craft elegant landscape experiences for villas, courtyards, poolside settings, and commercial environments with a seamless journey from concept to completion.",
+      "badge": "Featured project flow",
+      "badgeTitle": "Design. Build. Renovate.",
+      "cardTitle": "Simple presentation, premium impact",
+      "cardBody": "Every section is designed to make the work shine with fast clarity, visual calm, and memorable movement.",
+      "badgeMini": "Luxury outdoor living"
+    },
+    "services": {
+      "eyebrow": "Core services",
+      "title": "A complete landscape journey under one studio",
+      "description": "We help clients shape outdoor spaces through thoughtful design, confident execution, and strategic renovation."
+    },
+    "metrics": {
+      "eyebrow": "Studio by the numbers",
+      "title": "Built around beauty, function, and measurable confidence",
+      "description": "Strong visuals matter, but the project story becomes even stronger when backed by delivery, quality, and trust.",
+      "items": [
+        {
+          "value": "120+",
+          "label": "landscape projects delivered"
+        },
+        {
+          "value": "100",
+          "label": "pool environments completed"
+        },
+        {
+          "value": "75+",
+          "label": "garden renovations transformed"
+        }
+      ]
+    },
+    "projects": {
+      "eyebrow": "Selected work",
+      "title": "Projects that balance luxury presence with effortless usability",
+      "description": "From refined villas to commercial arrivals, each project is shaped to feel clean, smart, and beautifully lived in."
+    },
+    "process": {
+      "eyebrow": "How we work",
+      "title": "From first idea to final handover, the journey stays clear",
+      "description": "Our workflow is simple for the client and precise for the site team, so every detail feels intentional.",
+      "items": [
+        {
+          "title": "Discovery & vision",
+          "body": "We listen carefully, review the site context, and define the atmosphere, goals, and practical needs of the outdoor space."
+        },
+        {
+          "title": "Concept & detailing",
+          "body": "We translate strategy into visual concepts, material directions, zoning, planting intent, and buildable technical decisions."
+        },
+        {
+          "title": "Build & site delivery",
+          "body": "Execution is coordinated with quality control, clear communication, and a premium finish across hardscape, planting, and lighting."
+        },
+        {
+          "title": "Refresh & long-term value",
+          "body": "For renovation work, we preserve what matters, upgrade what underperforms, and elevate the overall experience without unnecessary waste."
+        }
+      ],
+      "highlights": {
+        "curated": {
+          "title": "Curated visual language",
+          "body": "Elegant images, disciplined layouts, and balanced sections help the work speak quickly and beautifully."
+        },
+        "delivery": {
+          "title": "Turnkey confidence",
+          "body": "We align design, procurement, and construction into a single clear delivery flow."
+        },
+        "details": {
+          "title": "Premium detailing",
+          "body": "Planting, lighting, seating, finishes, and circulation are resolved as one complete outdoor experience."
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Client voice",
+      "title": "What clients remember most is how effortless the result feels",
+      "description": "Beautiful work is important, but trust grows when the process is smooth and the final space truly works."
+    },
+    "faq": {
+      "eyebrow": "Questions answered",
+      "title": "Everything clients usually want to know before starting",
+      "description": "A clear project experience begins with simple, direct answers around scope, delivery, and renovation possibilities."
+    },
+    "cta": {
+      "title": "Let’s shape a landscape that feels elegant from the very first look",
+      "description": "Tell us about your space, your ambition, and how you want people to feel when they arrive."
+    },
+    "gallery": {
+      "eyebrow": "Studio gallery",
+      "title": "A visual gallery designed to stop the scroll and hold attention",
+      "description": "Large imagery, clean titles, and graceful motion keep the presentation simple, elegant, and memorable."
+    }
+  },
+  "servicesData": {
+    "design": {
+      "title": "Landscape Design",
+      "body": "Concept development, mood direction, circulation planning, planting strategy, and presentation-ready layouts shaped around your site and lifestyle."
+    },
+    "build": {
+      "title": "Landscape Build",
+      "body": "Turnkey outdoor execution covering hardscape, planting, lighting, water features, pergolas, pools, and precise on-site coordination."
+    },
+    "renovation": {
+      "title": "Landscape Renovation",
+      "body": "Upgrade aging gardens and outdoor areas with smarter flow, stronger materials, fresh planting, and a more premium overall identity."
+    }
+  },
+  "projects": {
+    "eyebrow": "Project library",
+    "title": "A portfolio built for clarity, beauty, and easy exploration",
+    "description": "Filter the work by project type to quickly explore residential landscapes, commercial sites, pool environments, and courtyards.",
+    "filters": [
+      {
+        "key": "all",
+        "label": "All"
+      },
+      {
+        "key": "residential",
+        "label": "Residential"
+      },
+      {
+        "key": "commercial",
+        "label": "Commercial"
+      },
+      {
+        "key": "poolside",
+        "label": "Poolside"
+      },
+      {
+        "key": "courtyard",
+        "label": "Courtyard"
+      }
+    ]
+  },
+  "projectDetails": {
+    "projectFacts": "Project facts",
+    "location": "Location",
+    "area": "Area",
+    "year": "Year",
+    "challenge": "The challenge",
+    "solution": "The solution"
+  },
+  "about": {
+    "eyebrow": "About the studio",
+    "title": "We create outdoor spaces that feel composed, premium, and deeply usable",
+    "description": "VerdeScape blends calm design language with practical site intelligence to create landscapes that look exceptional and function beautifully.",
+    "story": "Our studio approach is rooted in visual simplicity, smart planning, and outdoor experiences that feel natural to live in. Whether a client needs a complete build or a considered renovation, we focus on creating atmosphere, clarity, and long-term value.",
+    "valuesEyebrow": "What shapes the work",
+    "valuesTitle": "Design values that guide every decision",
+    "valuesDescription": "We care about elegance, clarity, and a result that still feels good months and years after handover.",
+    "values": [
+      {
+        "title": "Elegant clarity",
+        "body": "Layouts, materials, and planting are selected to create calm confidence rather than visual noise."
+      },
+      {
+        "title": "Buildable intelligence",
+        "body": "Ideas are developed with execution in mind, so the finished result stays true to the concept."
+      },
+      {
+        "title": "Lasting value",
+        "body": "We design for real life, with practical movement, durable choices, and spaces that age gracefully."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Start the conversation",
+    "title": "Tell us about your site, your style, and your project ambition",
+    "description": "Whether you need a new landscape, a full build package, or a renovation strategy, we’d love to hear about it.",
+    "phone": "Phone",
+    "email": "Email",
+    "location": "Location",
+    "formTitle": "Request a consultation",
+    "form": {
+      "name": "Full name",
+      "phone": "Phone number",
+      "email": "Email address",
+      "message": "Project details",
+      "submit": "Send request"
+    }
+  },
+  "terms": {
+    "eyebrow": "Legal",
+    "title": "Terms & Conditions",
+    "description": "Basic terms related to the use of this website and the initial inquiry process.",
+    "points": [
+      "This website is provided for informational and marketing purposes related to VerdeScape services.",
+      "Submitting a contact form does not create a binding commercial agreement and remains subject to project review and scope confirmation.",
+      "All imagery, copy, and brand elements on the website are protected and may not be reused without written permission.",
+      "Project timelines, budgets, and deliverables are agreed separately in formal proposals and contracts."
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Legal",
+    "title": "Privacy Policy",
+    "description": "How we handle information submitted through the website.",
+    "points": [
+      "We only collect the information needed to respond to inquiries and understand potential project requirements.",
+      "Submitted contact details are not sold to third parties and are used strictly for communication related to your request.",
+      "We may keep inquiry details internally to improve future communication, estimation, and project planning.",
+      "If you want your submitted information removed, you can contact us directly using the published studio email."
+    ]
+  },
+  "footer": {
+    "description": "A bilingual landscape website experience built to present design, build, and renovation services with elegance, clarity, and conversion-friendly structure.",
+    "links": "Quick links",
+    "contact": "Contact"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist or may have moved."
+  },
+  "galleryPage": {
+    "eyebrow": "Curated gallery",
+    "title": "Gallery crafted to let the visuals do the talking",
+    "description": "A dedicated collection of signature outdoor scenes, premium planting moments, and refined landscape compositions presented with elegant motion.",
+    "badges": [
+      "Luxury outdoor imagery",
+      "Animated visual storytelling",
+      "Clean bilingual presentation"
+    ],
+    "grid": {
+      "eyebrow": "Visual library",
+      "title": "Curated scenes with clean titles and immersive presentation",
+      "description": "Every image is presented to feel premium, spacious, and easy to browse on desktop, tablet, and mobile."
+    },
+    "cta": {
+      "eyebrow": "Start your project",
+      "title": "Want a landscape story that looks this polished in real life?",
+      "description": "Let’s turn your outdoor space into a premium experience designed with clarity, built with detail, and finished with lasting elegance.",
+      "primary": "Request a consultation",
+      "secondary": "View projects"
+    }
+  }
+}
